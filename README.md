@@ -1,4 +1,4 @@
-# UzakKol
+# Uzak Kol
 
 PS4 ve PS5 için Android uzaktan oynatma uygulaması. Açık kaynak chiaki-ng üzerine kuruludur
 (AGPL-3.0, https://github.com/streetpea/chiaki-ng). Sony ile bağlantısı yoktur.
